@@ -1,5 +1,5 @@
-About psycopg2-split-feedstock
-==============================
+About psycopg2-feedstock
+========================
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/psycopg2-feedstock/blob/main/LICENSE.txt)
 
@@ -16,7 +16,6 @@ Documentation: http://initd.org/psycopg/docs/
 Psycopg is the most popular PostgreSQL adapter for the Python programming
 language. Its main features are the complete implementation of the Python DB
 API 2.0 specification and the thread safety.
-
 
 Current build status
 ====================
@@ -43,90 +42,6 @@ Current build status
         <table>
           <thead><tr><th>Variant</th><th>Status</th></tr></thead>
           <tbody><tr>
-              <td>linux_aarch64_python3.11.____cpython</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_aarch64_python3.11.____cpython" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_aarch64_python3.12.____cpython</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_aarch64_python3.12.____cpython" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_aarch64_python3.13.____cp313</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_aarch64_python3.13.____cp313" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_aarch64_python3.14.____cp314</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_aarch64_python3.14.____cp314" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_aarch64_python3.14.____cp314t</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_aarch64_python3.14.____cp314t" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_aarch64_python3.15.____cp315</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_aarch64_python3.15.____cp315" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_ppc64le_python3.11.____cpython</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_ppc64le_python3.11.____cpython" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_ppc64le_python3.12.____cpython</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_ppc64le_python3.12.____cpython" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_ppc64le_python3.13.____cp313</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_ppc64le_python3.13.____cp313" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_ppc64le_python3.14.____cp314</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_ppc64le_python3.14.____cp314" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_ppc64le_python3.14.____cp314t</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_ppc64le_python3.14.____cp314t" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>linux_ppc64le_python3.15.____cp315</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/psycopg2-feedstock?branchName=main&jobName=linux&configuration=linux%20linux_ppc64le_python3.15.____cp315" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
               <td>osx_64_python3.11.____cpython</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=821&branchName=main">
@@ -224,11 +139,12 @@ Current release info
 | Name | Downloads | Version | Platforms |
 | --- | --- | --- | --- |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-psycopg2-green.svg)](https://anaconda.org/conda-forge/psycopg2) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/psycopg2.svg)](https://anaconda.org/conda-forge/psycopg2) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/psycopg2.svg)](https://anaconda.org/conda-forge/psycopg2) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/psycopg2.svg)](https://anaconda.org/conda-forge/psycopg2) |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-psycopg2--binary-green.svg)](https://anaconda.org/conda-forge/psycopg2-binary) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/psycopg2-binary.svg)](https://anaconda.org/conda-forge/psycopg2-binary) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/psycopg2-binary.svg)](https://anaconda.org/conda-forge/psycopg2-binary) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/psycopg2-binary.svg)](https://anaconda.org/conda-forge/psycopg2-binary) |
 
-Installing psycopg2-split
-=========================
+Installing psycopg2
+===================
 
-Installing `psycopg2-split` from the `conda-forge` channel can be achieved by adding `conda-forge` to your channels with:
+Installing `psycopg2` from the `conda-forge` channel can be achieved by adding `conda-forge` to your channels with:
 
 ```
 conda config --add channels conda-forge
@@ -242,7 +158,7 @@ How to use
 <summary>With conda</summary>
 
 ```
-conda install psycopg2
+conda install psycopg2 psycopg2-binary
 ```
 
 </details>
@@ -251,7 +167,7 @@ conda install psycopg2
 <summary>With mamba</summary>
 
 ```
-mamba install psycopg2
+mamba install psycopg2 psycopg2-binary
 ```
 
 </details>
@@ -261,9 +177,9 @@ mamba install psycopg2
 
 ```
 # for adding to your local project
-pixi add psycopg2
+pixi add psycopg2 psycopg2-binary
 # for installing globally
-pixi global install psycopg2
+pixi global install psycopg2 psycopg2-binary
 ```
 
 </details>
@@ -357,17 +273,17 @@ Terminology
                   produce the finished article (built conda distributions)
 
 
-Updating psycopg2-split-feedstock
-=================================
+Updating psycopg2-feedstock
+===========================
 
-If you would like to improve the psycopg2-split recipe or build a new
+If you would like to improve the psycopg2 recipe or build a new
 package version, please fork this repository and submit a PR. Upon submission,
 your changes will be run on the appropriate platforms to give the reviewer an
 opportunity to confirm that the changes result in a successful build. Once
 merged, the recipe will be re-built and uploaded automatically to the
 `conda-forge` channel, whereupon the built conda packages will be available for
 everybody to install and use from the `conda-forge` channel.
-Note that all branches in the conda-forge/psycopg2-split-feedstock are
+Note that all branches in the conda-forge/psycopg2-feedstock are
 immediately built and any created packages are uploaded, so PRs should be based
 on branches in forks, and branches in the main repository should only be used to
 build distinct package versions.
