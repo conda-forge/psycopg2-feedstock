@@ -1,0 +1,97 @@
+schema_version: 1
+
+context:
+  name: psycopg2
+  version: "2.9.13"
+
+recipe:
+  name: ${{ name|lower }}-split
+  version: ${{ version }}
+
+source:
+  url: https://pypi.org/packages/source/p/psycopg2/psycopg2-${{ version }}.tar.gz
+  sha256: d36784fc2dae69523ba4b79c7d1d1b4d6e83e87836874f111262f4db940b16a6
+  patches:
+    - 0001-have-openssl.patch
+
+build:
+  number: 2
+
+outputs:
+  - package:
+      name: ${{ name }}
+    build:
+      script:
+        file: ${{ "install_psycopg2.sh" if unix else "install_psycopg2.bat" }}
+    requirements:
+      build:
+        - if: build_platform != target_platform
+          then:
+            - python
+            - cross-python_${{ target_platform }}
+        - ${{ compiler('c') }}
+        - ${{ stdlib("c") }}
+      host:
+        - python
+        - pip
+        - if: not linux
+          then: openssl
+        - setuptools >=70.1
+        - postgresql
+      run:
+        - python
+        - if: not linux
+          then: openssl
+        # libpq is a repackaging of only the library to connect to postgres
+        - libpq
+    tests:
+      - python:
+          imports:
+            - psycopg2
+            - psycopg2._psycopg
+          pip_check: true
+  # alternative name for the package, patched to rename the package in the
+  # metadata so pip check will pass for packages that depend on pyscopg2-binary
+  - package:
+      name: psycopg2-binary
+    build:
+      skip:
+        - not linux64
+        - match(python, "!=${{ python_min }}")
+      noarch: python
+      script:
+        file: install_psycopg2-binary.sh
+    requirements:
+      host:
+        - python ${{ python_min }}.*
+        - pip
+        - setuptools
+      run:
+        - python >=${{ python_min }}
+        - ${{ pin_subpackage(name, upper_bound='x.x.x.x.x.x') }}
+    tests:
+      - python:
+          imports:
+            - psycopg2
+          pip_check: true
+          python_version:
+            - ${{ python_min }}
+            - "*"
+
+about:
+  license: LGPL-3.0-or-later
+  license_file: LICENSE
+  summary: PostgreSQL database adapter for Python
+  description: |
+    Psycopg is the most popular PostgreSQL adapter for the Python programming
+    language. Its main features are the complete implementation of the Python DB
+    API 2.0 specification and the thread safety.
+  homepage: http://initd.org/psycopg/
+  repository: https://github.com/psycopg/psycopg2/
+  documentation: http://initd.org/psycopg/docs/
+
+extra:
+  recipe-maintainers:
+    - msarahan
+    - ocefpaf
+    - xylar
