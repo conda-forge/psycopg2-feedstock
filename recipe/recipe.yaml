@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: psycopg
-  version: "3.3.9"
+  version: "3.3.10"
 
 recipe:
   name: psycopg-split
@@ -10,16 +10,16 @@ recipe:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/p/psycopg/psycopg-${{ version }}.tar.gz
-    sha256: 87c1d85c3e0e88e811d3c0b3808f947bd967c6faf34af6cd86fd021f77793d6c
+    sha256: 29583a16c32c3472839df753e4297ce1b02511b3b0204d7f8e90c53de6a1d972
     target_directory: psycopg
     patches:
       - 0001-remove-tzdata-for-pip-check.patch
   - url: https://files.pythonhosted.org/packages/source/p/psycopg-c/psycopg_c-${{ version }}.tar.gz
-    sha256: 591fcbcb40e089235a7f096b9e887e71ccae78fd337aba198d918e33707c5e01
+    sha256: 6591572660e5e7d34bfc8eacad1886414feed3d11ba6e5fb9a6278e1ffc4ee3c
     target_directory: psycopg-c
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   - package:
@@ -38,8 +38,7 @@ outputs:
       host:
         - python
         - pip
-        # conda-forge didn't build 80.3.1, so pin the lowest available higher version
-        - setuptools ==83.0.0
+        - setuptools ==84.1.0
         - wheel >=0.37
         - libpq
       run:
@@ -54,7 +53,7 @@ outputs:
   - package:
       name: psycopg
     build:
-      number: 1
+      number: 0
       skip:
         - not linux64
         - match(python, "!=${{ python_min }}")
