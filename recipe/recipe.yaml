@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: psycopg
-  version: "3.3.10"
+  version: "3.3.11"
 
 recipe:
   name: psycopg-split
@@ -10,12 +10,12 @@ recipe:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/p/psycopg/psycopg-${{ version }}.tar.gz
-    sha256: 29583a16c32c3472839df753e4297ce1b02511b3b0204d7f8e90c53de6a1d972
+    sha256: 4def5804265c295cf4ceb25687864f9e1dcb10960d2aa3696f00976e8c4583c4
     target_directory: psycopg
     patches:
       - 0001-remove-tzdata-for-pip-check.patch
   - url: https://files.pythonhosted.org/packages/source/p/psycopg-c/psycopg_c-${{ version }}.tar.gz
-    sha256: 6591572660e5e7d34bfc8eacad1886414feed3d11ba6e5fb9a6278e1ffc4ee3c
+    sha256: 9a651728d6e1008bb70a509062cdf5d520bd4c75c00f2117efa9c37a10582f16
     target_directory: psycopg-c
 
 build:
